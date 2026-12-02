@@ -1,3 +1,15 @@
+# Portfolio navigation
+
+My primary developer profile is now maintained at **[ADII1205](https://github.com/ADII1205)**.
+
+## Explore my work
+
+- [PlotCraft Studio](https://github.com/ADII1205/PlotCraft) — residential concept planning prototype.
+- [OSINT Toolkit](https://github.com/ADII1205/OSINT-Toolkit) — authorized domain research toolkit.
+- [Resume Forge](https://github.com/ADII1205/Resume-Forge-) — product concept and roadmap.
+
+## Original profile introduction
+
 
 <div align="center">
 
@@ -41,11 +53,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adi1205&show_icons=true&theme=tokyonight&hide_border=true" width="95%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ADII1205&show_icons=true&theme=tokyonight&hide_border=true" width="95%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adi1205&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADII1205&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---

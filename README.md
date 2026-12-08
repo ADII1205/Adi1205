@@ -4,6 +4,8 @@ My primary developer profile is now maintained at **[ADII1205](https://github.co
 
 ## Explore my work
 
+- [Parcel Lab](parcel-lab/) — AI-assisted polyglot logistics experiments with seven languages and smoke tests.
+
 - [PlotCraft Studio](https://github.com/ADII1205/PlotCraft) — residential concept planning prototype.
 - [OSINT Toolkit](https://github.com/ADII1205/OSINT-Toolkit) — authorized domain research toolkit.
 - [Resume Forge](https://github.com/ADII1205/Resume-Forge-) — product concept and roadmap.
